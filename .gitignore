@@ -1,0 +1,40 @@
+# Data files
+data/*.csv
+data/*.json
+data/*.pkl
+*.h5
+*.hdf5
+
+# Model files
+models/*.pt
+models/*.pth
+models/*.keras
+models/*.pkl
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large files
+*.zip
+*.tar.gz
